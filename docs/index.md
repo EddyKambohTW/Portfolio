@@ -29,9 +29,7 @@ Forecasts the next hour's total electricity consumption (kWh) for households in 
 
 `Python` `scikit-learn` `Optuna` `SHAP` `Fairlearn` `pandas` `MLflow` `DVC` `Docker` `Jupyter`
 
-### AutoML energy consumption forecasting (MLOps pipeline)
-
-*Source code available on request via [LinkedIn](https://www.linkedin.com/in/eddyk1).*
+### [AutoML energy consumption forecasting (MLOps pipeline)](https://github.com/EddyKambohTW/projet-automl-energy-peak--002-)
 
 An end-to-end MLOps pipeline that predicts total hourly electricity consumption (kWh) from smart-thermostat data collected at three stations.
 
