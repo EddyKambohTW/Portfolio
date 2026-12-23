@@ -16,9 +16,7 @@ title: Eddy Frank Fotsing Kamboh
 
 ## Projects
 
-*The source code for these projects is in private GitHub repositories and is available on request via [LinkedIn](https://www.linkedin.com/in/eddyk1).*
-
-### Hilo (Hydro-Québec) energy consumption forecasting with responsible AI
+### [Hilo (Hydro-Québec) energy consumption forecasting with responsible AI](https://github.com/EddyKambohTW/hiloquebecenergyprediction)
 
 Forecasts the next hour's total electricity consumption (kWh) for households in Hydro-Québec's **Hilo** demand-response program. Hilo can remotely reduce heating during winter peaks, so accurate hourly forecasts help plan peak events. Team project with Rami Alrishan.
 
@@ -33,6 +31,8 @@ Forecasts the next hour's total electricity consumption (kWh) for households in 
 
 ### AutoML energy consumption forecasting (MLOps pipeline)
 
+*Source code available on request via [LinkedIn](https://www.linkedin.com/in/eddyk1).*
+
 An end-to-end MLOps pipeline that predicts total hourly electricity consumption (kWh) from smart-thermostat data collected at three stations.
 
 - **Data & features:** indoor, outdoor and set-point temperatures; weather (solar irradiation, humidity, wind, snow); connected clients and thermostats; calendar and peak-event indicators. Feature engineering adds lags, rolling means and outlier handling.
@@ -42,7 +42,7 @@ An end-to-end MLOps pipeline that predicts total hourly electricity consumption 
 
 `Python` `H2O AutoML` `MLflow` `DVC` `FastAPI` `Streamlit` `Docker` `GitHub Actions`
 
-### AI data assistant: chat with your CSV (Streamlit + Ollama)
+### [AI data assistant: chat with your CSV (Streamlit + Ollama)](https://github.com/EddyKambohTW/03-tp-03-assistant-ia-csv-streamlit-ollama)
 
 A Streamlit app for asking questions about a CSV file in plain language. Answers come from a **local LLM served by Ollama**, so the data never leaves your machine. Built for the course *420-C73-BB Processus et écosystèmes d'IA*.
 
